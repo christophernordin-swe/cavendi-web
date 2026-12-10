@@ -1,0 +1,30 @@
+[
+ {
+  "shape": "Bento Grid",
+  "theme": "grid",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "statement",
+  "imagery": "photographs, house 2, duotone ink",
+  "photos": [
+   "house:stockholm",
+   "house:owl"
+  ],
+  "entry": "none",
+  "fingerprint": "stage/bento/switcher/statement/rows/statement-footer",
+  "sections": [
+   "hero",
+   "bento",
+   "switcher",
+   "statement",
+   "contact-rows",
+   "footer"
+  ],
+  "signature": "the stance on the brand cover, proved by a before and after title rewrite",
+  "waived": [],
+  "prompt": "a new site for Cavendi",
+  "date": "2026-12-10",
+  "mode": "build"
+ }
+]

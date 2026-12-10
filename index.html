@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cavendi, managementkonsulter för ekonomi, IT och compliance</title>
+<meta name="description" content="Cavendi är managementkonsulter som leder program åt ekonomichefer, IT-chefer och compliancechefer.">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="nav__mark" href="./" aria-label="Cavendi, till startsidan">
+      <img src="assets/img/cavendi-wordmark.svg" width="132" height="28" alt="">
+    </a>
+    <nav aria-label="Huvudmeny">
+      <ul class="nav__links">
+        <li><a href="#vad">Vad vi leder</a></li>
+        <li><a href="#skrivguide">Så skriver vi</a></li>
+        <li><a class="nav__contact" href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero__field">
+    <div class="hero__text">
+      <h1 id="hero-title">Vi säger vad vi tycker, och varför.</h1>
+      <p class="lead">Managementkonsulter som leder program åt ekonomi, IT och compliance.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#kontakt">Boka ett första samtal</a>
+        <a class="btn btn--secondary" href="#skrivguide">Se hur vi skriver</a>
+      </div>
+    </div>
+  </div>
+  <figure class="hero__photo" data-slot="hero" data-alt="Stockholm: Strandvägens fasader med en flock fåglar, svartvitt">
+    <img src="assets/img/stockholm-tall.jpg" width="1808" height="2475" alt="Strandvägens fasader i Stockholm med en flock fåglar över taken" fetchpriority="high">
+  </figure>
+</section>
+
+<section class="roles" id="vad" aria-labelledby="roles-title">
+  <div class="container">
+    <div class="roles__head">
+      <h2 id="roles-title">Vi leder program åt tre chefer</h2>
+      <p class="lead">Samma arbetssätt, tre olika frågor på bordet.</p>
+    </div>
+    <div class="bento">
+      <figure class="bento__photo" data-slot="roles" data-alt="Jorduggla på en ledning mot grå himmel, svartvitt">
+        <img src="assets/img/owl-tall.jpg" width="1811" height="2475" alt="En jorduggla sitter på en ledning och tittar mot kameran" loading="lazy">
+      </figure>
+      <article class="tile tile--lead">
+        <h3>Ekonomichefen</h3>
+        <p>Beslutsunderlag som en styrgrupp kan agera på, och uppföljning som visar om det blev av.</p>
+      </article>
+      <article class="tile">
+        <h3>IT-chefen</h3>
+        <p>Styrning av IT-leverantörer, från avtal till exitplan.</p>
+      </article>
+      <article class="tile">
+        <h3>Compliancechefen</h3>
+        <p>DORA och leverantörsrisk, med ett register som håller vid granskning.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="rewrite on-field" id="skrivguide" aria-labelledby="rewrite-title">
+  <div class="container rewrite__grid">
+    <div class="rewrite__head">
+      <h2 id="rewrite-title">Rubriken är slutsatsen</h2>
+      <p class="lead">Läs bara rubrikerna i ett underlag från oss, och du har förstått det.</p>
+    </div>
+    <div class="switch" data-switch>
+      <div class="switch__tabs" role="tablist" aria-label="Exempel">
+        <button type="button" role="tab" id="t-lev" aria-controls="p-lev" aria-selected="true">Leverantörer</button>
+        <button type="button" role="tab" id="t-reg" aria-controls="p-reg" aria-selected="false" tabindex="-1">Registret</button>
+        <button type="button" role="tab" id="t-enk" aria-controls="p-enk" aria-selected="false" tabindex="-1">Enkäten</button>
+      </div>
+      <div class="switch__panel" role="tabpanel" id="p-lev" aria-labelledby="t-lev">
+        <dl class="pair">
+          <dt>Före</dt><dd class="pair__before"><s>Leverantörsanalys</s></dd>
+          <dt>Efter</dt><dd class="pair__after">Fem leverantörer står för 80&nbsp;% av risken</dd>
+        </dl>
+      </div>
+      <div class="switch__panel" role="tabpanel" id="p-reg" aria-labelledby="t-reg">
+        <dl class="pair">
+          <dt>Före</dt><dd class="pair__before"><s>Det är viktigt att notera att leverantörsregistret i nuläget inte är komplett avseende samtliga kritiska leverantörer</s></dd>
+          <dt>Efter</dt><dd class="pair__after">Registret är inte komplett. Tre kritiska leverantörer saknas fortfarande</dd>
+        </dl>
+      </div>
+      <div class="switch__panel" role="tabpanel" id="p-enk" aria-labelledby="t-enk">
+        <dl class="pair">
+          <dt>Före</dt><dd class="pair__before"><s>Resultat av enkätundersökning bland medarbetare (n=45)</s></dd>
+          <dt>Efter</dt><dd class="pair__after">Två av tre medarbetare vill ha tydligare prioriteringar</dd>
+        </dl>
+      </div>
+      <p class="switch__note">Exemplen kommer ur vår skrivguide och är inte uppgifter från ett uppdrag.</p>
+    </div>
+  </div>
+</section>
+
+<section class="statement" aria-label="Hur vi skriver">
+  <div class="container">
+    <p class="statement__text">Vi stryker <s>synergier</s>, <s>holistisk</s> och <s>best practice</s>. Kvar blir vad som ska hända, vem som gör det och när.</p>
+  </div>
+</section>
+
+<section class="contact" id="kontakt" aria-labelledby="contact-title">
+  <div class="container contact__grid">
+    <div class="contact__head">
+      <h2 id="contact-title">Börja med ett samtal</h2>
+      <p class="lead">Berätta vilket program som oroar dig. Vi svarar med vad vi skulle göra först.</p>
+    </div>
+    <dl class="contact__rows">
+      <div class="contact__row"><dt>E-post</dt><dd><span class="fill" data-fill="email">e-postadress saknas</span></dd></div>
+      <div class="contact__row"><dt>Telefon</dt><dd><span class="fill" data-fill="phone">telefonnummer saknas</span></dd></div>
+    </dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer on-field">
+  <div class="container footer__grid">
+    <p class="footer__line">Slutsatsen först. Underlaget efter.</p>
+    <img class="footer__mark" src="assets/img/cavendi-wordmark-mc-white.svg" width="300" height="84" alt="Cavendi Management consulting">
+    <ul class="footer__links">
+      <li><a href="#vad">Vad vi leder</a></li>
+      <li><a href="#skrivguide">Så skriver vi</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+    <p class="footer__legal">&copy; 2026 Cavendi</p>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('[data-switch]').forEach((sw) => {
+  const tabs = [...sw.querySelectorAll('[role="tab"]')];
+  const show = (tab, focus) => {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t));
+    t.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { e.preventDefault(); show(tabs[(i + d + tabs.length) % tabs.length], true); }
+    });
+  });
+  show(tabs[0]);
+});
+</script>
+<script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
